@@ -32,4 +32,4 @@ These are versions of MusicBot that we don't maintain. They usually run our curr
 ### Need help?
 The information on the wiki pages accessible through the sidebar on the right **may contain answers to your questions**. Please read them. **If you still have an issue**, join our [Discord server](http://discord.gg/bots).
 
-[![Discord](https://discordapp.com/api/guilds/158108720583147520/widget.png)](http://discord.gg/bots)
+[![Discord](https://discordapp.com/api/guilds/158108720583147520/widget.png)](http://discord.gg/tpaygpg)
